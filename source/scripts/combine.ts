@@ -117,7 +117,8 @@ async function processQmod(mod: Mod, gameVersion: string): Promise<QmodResult> {
     .find((arg) => arg.startsWith("--refreshCovers="))
     ?.substring("--refreshCovers=".length)
     .split(",") || [];
-  if (refreshCoverIds.includes(mod.id || "") && mod.cover) {
+  const refreshListingCover = refreshCoverIds.includes(mod.id || "") && Boolean(mod.cover);
+  if (refreshListingCover) {
     metadata.image = null;
   }
 
@@ -192,7 +193,7 @@ async function processQmod(mod: Mod, gameVersion: string): Promise<QmodResult> {
           const json = JSON5.parse(await infoFile.async("text"));
           coverImageFilename = json.coverImageFilename || json.coverImage;
 
-          if (coverImageFilename && !isNullOrWhitespace(coverImageFilename) && coverImageFilename !== "undefined") {
+          if (!refreshListingCover && coverImageFilename && !isNullOrWhitespace(coverImageFilename) && coverImageFilename !== "undefined") {
             coverFile = zip.file(coverImageFilename);
 
             if (coverFile == null) {
