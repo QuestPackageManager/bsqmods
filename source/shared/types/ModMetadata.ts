@@ -19,6 +19,9 @@ export interface ModImageMetadata {
   /** The hash of the original cover image */
   hash: Sha1Hash | null;
 
+  /** Listing URL used when the cover was explicitly refreshed */
+  listingCoverUrl?: string;
+
   /** The extension of the original cover image */
   extension: string | null;
 }
