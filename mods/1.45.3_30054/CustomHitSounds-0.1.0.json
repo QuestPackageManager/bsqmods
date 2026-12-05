@@ -1,0 +1,16 @@
+{
+  "name": "Custom Hit Sounds",
+  "description": "It allows you to choose from different hit sounds already implemented or import your own hit sounds.",
+  "id": "CustomHitSounds",
+  "version": "0.1.0",
+  "author": "TPGV5028",
+  "authorIcon": "https://avatars.githubusercontent.com/u/305372277?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/tpgv5028/CustomHitSounds/releases/download/v0.1.0/CustomHitSounds.qmod",
+  "dependencies": [],
+  "source": "https://github.com/tpgv5028/CustomHitSounds/",
+  "cover": "https://raw.githubusercontent.com/tpgv5028/CustomHitSounds/main/cover.png",
+  "funding": [],
+  "website": "https://github.com/tpgv5028/CustomHitSounds/",
+  "ai": "fully-vibed"
+}
