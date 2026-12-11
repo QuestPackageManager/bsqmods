@@ -1,0 +1,16 @@
+{
+  "name": "MenuFloaters",
+  "description": "Floating notes in the main menu.",
+  "id": "MenuFloaters",
+  "version": "0.0.4",
+  "author": "Mrblob,TheBlackParrot is the original creator",
+  "authorIcon": "https://avatars.githubusercontent.com/u/346825580?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/Mrblob86/Menu-floaters-quest-port/releases/tag/0.0.4",
+  "dependencies": [],
+  "source": "https://github.com/Mrblob86/Menu-floaters-quest-port/",
+  "cover": null,
+  "funding": [],
+  "website": "https://github.com/Mrblob86/Menu-floaters-quest-port/",
+  "ai": "fully-vibed"
+}
