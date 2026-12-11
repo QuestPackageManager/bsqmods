@@ -1,0 +1,16 @@
+{
+  "name": "UIqolor",
+  "description": "Recolor the Beat Saber UI by hue.",
+  "id": "UIqolor",
+  "version": "0.1.0",
+  "author": "Mrblob86",
+  "authorIcon": "https://avatars.githubusercontent.com/u/346825580?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/Mrblob86/UIqolor/releases/download/v0.1.0/UIqolor.qmod",
+  "dependencies": [],
+  "source": "https://github.com/Mrblob86/UIqolor/",
+  "cover": null,
+  "funding": [],
+  "website": "https://github.com/Mrblob86/UIqolor/",
+  "ai": "fully-vibed"
+}
