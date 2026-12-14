@@ -12,7 +12,7 @@
   "dependencies": {
     "@astrojs/check": "^0.9.12",
     "@astrojs/react": "^6.0.6",
-    "@astrojs/ts-plugin": "^1.11.0",
+    "@astrojs/ts-plugin": "^1.11.1",
     "@heroicons/react": "^2.2.0",
     "@playform/compress": "^0.2.6",
     "@tailwindcss/postcss": "^4.3.5",
@@ -21,7 +21,7 @@
     "@types/file-saver": "^2.0.7",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "astro": "^7.4.14",
+    "astro": "^7.5.0",
     "autoprefixer": "^10.7.1",
     "daisyui": "^5.8.3",
     "file-saver": "^2.0.5",
@@ -30,7 +30,7 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "reset-css": "^5.0.2",
-    "sass": "^1.108.2",
+    "sass": "^1.109.0",
     "tailwindcss": "^4.3.3",
     "tailwindcss-safe-area": "^1.4.0"
   }
