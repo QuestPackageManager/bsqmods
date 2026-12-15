@@ -117,7 +117,11 @@ async function processQmod(mod: Mod, gameVersion: string): Promise<QmodResult> {
     .find((arg) => arg.startsWith("--refreshCovers="))
     ?.substring("--refreshCovers=".length)
     .split(",") || [];
-  const refreshListingCover = refreshCoverIds.includes(mod.id || "") && Boolean(mod.cover);
+  const listingCoverUrl = mod.cover;
+  const refreshHolidaySwitcherCover =
+    mod.id === "seasonalthemes" && metadata.image?.listingCoverUrl !== listingCoverUrl;
+  const refreshListingCover =
+    Boolean(listingCoverUrl) && (refreshCoverIds.includes(mod.id || "") || refreshHolidaySwitcherCover);
   if (refreshListingCover) {
     metadata.image = null;
   }
@@ -289,6 +293,9 @@ async function processQmod(mod: Mod, gameVersion: string): Promise<QmodResult> {
             .toFile(coverFilename);
         }
 
+        if (refreshListingCover && listingCoverUrl) {
+          metadata.image.listingCoverUrl = listingCoverUrl;
+        }
         mod.cover = `${urlBase}/covers/${basename(coverFilename as string)}`;
       } catch (error) {
         output.warnings.push("Error processing cover file");
