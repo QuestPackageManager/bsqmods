@@ -1,0 +1,18 @@
+{
+  "name": "Model Downloader",
+  "description": "Browse and install custom sabers, notes and walls from QuestSaber.com in-game, and receive sabers, songs, playlists and mods sent from questsaber.com",
+  "id": "modeldownloader",
+  "version": "1.0.0",
+  "author": "dragonteenie",
+  "authorIcon": "https://avatars.githubusercontent.com/u/182893760?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/DragonTeenie/ModelDownloader/releases/download/v1.0.0/ModelDownloader.qmod",
+  "dependencies": [],
+  "source": "https://github.com/DragonTeenie/ModelDownloader/",
+  "cover": "https://raw.githubusercontent.com/DragonTeenie/ModelDownloader/main/cover.png",
+  "funding": [
+    "https://ko-fi.com/questsaber"
+  ],
+  "website": "https://questsaber.com",
+  "ai": "none"
+}
