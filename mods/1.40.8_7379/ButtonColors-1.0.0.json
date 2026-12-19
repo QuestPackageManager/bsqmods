@@ -1,0 +1,16 @@
+{
+  "name": "ButtonColors",
+  "description": "Change the color of the menu buttons, with an RGB mode.",
+  "id": "ButtonColors",
+  "version": "1.0.0",
+  "author": "Mrblob86",
+  "authorIcon": "https://avatars.githubusercontent.com/u/346825580?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/Mrblob86/Buttoncolors/releases/download/1%2C0%2C0/ButtonColors.qmod",
+  "dependencies": [],
+  "source": "https://github.com/Mrblob86/Buttoncolors/",
+  "cover": null,
+  "funding": [],
+  "website": "https://github.com/Mrblob86/Buttoncolors/",
+  "ai": "fully-vibed"
+}
