@@ -1,0 +1,29 @@
+{
+  "name": "BS Fixes",
+  "description": "Fixes for bugs in the base game",
+  "id": "BSFixes",
+  "version": "1.1.0",
+  "author": "FrozenAlex",
+  "authorIcon": "https://avatars.githubusercontent.com/u/80212088?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/bsq-ports/BSFixes/releases/download/v1.1.0/BSFixes.qmod",
+  "dependencies": [
+    {
+      "id": "beatsaber-hook",
+      "version": "^10.0.0"
+    },
+    {
+      "id": "flamingo",
+      "version": "^1.3.3"
+    },
+    {
+      "id": "paper2_scotland2",
+      "version": "^4.8.1"
+    }
+  ],
+  "source": "https://github.com/bsq-ports/BSFixes/",
+  "cover": null,
+  "funding": [],
+  "website": "https://github.com/bsq-ports/BSFixes/",
+  "ai": "none"
+}
