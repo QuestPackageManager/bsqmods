@@ -1,0 +1,16 @@
+{
+  "name": "BeatCam",
+  "description": "Creates a Virtual Camera so it can be used for live streaming, recording, Discord screensharing, etc.",
+  "id": "beatcam",
+  "version": "0.1.0",
+  "author": "Jess",
+  "authorIcon": "https://avatars.githubusercontent.com/u/62964686?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/RainzDev/BeatCam/releases/download/v0.1.0/BeatCam.qmod",
+  "dependencies": [],
+  "source": "https://github.com/RainzDev/BeatCam/",
+  "cover": null,
+  "funding": [],
+  "website": "https://github.com/RainzDev/BeatCam/",
+  "ai": "assisted"
+}
