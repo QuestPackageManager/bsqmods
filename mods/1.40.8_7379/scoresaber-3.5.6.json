@@ -1,0 +1,51 @@
+{
+  "name": "ScoreSaber",
+  "description": "The home of competitive Beat Saber. Ranked maps, PP, replays, detailed stats & more. Est. May 2018.",
+  "id": "scoresaber",
+  "version": "3.5.6",
+  "author": "Umbranox, Optimus, RedBrumbler, Qwasyx",
+  "authorIcon": "https://avatars.githubusercontent.com/u/59584132?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/ScoreSaber/quest-mod/releases/download/v3.5.6/ScoreSaber-1.40.8.qmod",
+  "dependencies": [
+    {
+      "id": "beatsaber-hook",
+      "version": "^6.4.2"
+    },
+    {
+      "id": "bsml",
+      "version": "^0.4.55"
+    },
+    {
+      "id": "custom-types",
+      "version": "^0.18.3"
+    },
+    {
+      "id": "lapiz",
+      "version": "^0.2.23"
+    },
+    {
+      "id": "metacore",
+      "version": "^1.4.0"
+    },
+    {
+      "id": "paper2_scotland2",
+      "version": "^4.6.4"
+    },
+    {
+      "id": "songcore",
+      "version": "~1.1.26"
+    },
+    {
+      "id": "tinyxml2",
+      "version": "^10.0.0"
+    }
+  ],
+  "source": "https://github.com/ScoreSaber/quest-mod",
+  "cover": "https://raw.githubusercontent.com/ScoreSaber/quest-mod/v3.5.6/logo.jpg",
+  "funding": [
+    "https://patreon.com/scoresaber"
+  ],
+  "website": "https://scoresaber.com/quest",
+  "ai": "none"
+}
