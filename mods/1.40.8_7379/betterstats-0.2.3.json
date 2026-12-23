@@ -1,0 +1,16 @@
+{
+  "name": "BetterStats",
+  "description": "Better stats for Beat Saber: your previous best score, accuracy, rank, misses and bad cuts in the pause menu, plus a live miss / bad cut counter during the song.",
+  "id": "betterstats",
+  "version": "0.2.3",
+  "author": "fecikes",
+  "authorIcon": "https://avatars.githubusercontent.com/u/329612125?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/fecikes/BetterStats-Quest-1.40.8/releases/download/v0.2.3/BetterStats.qmod",
+  "dependencies": [],
+  "source": "https://github.com/fecikes/BetterStats-Quest-1.40.8/",
+  "cover": "https://raw.githubusercontent.com/fecikes/BetterStats-Quest-1.40.8/main/readme-cover.png",
+  "funding": [],
+  "website": "https://github.com/fecikes/BetterStats-Quest-1.40.8/",
+  "ai": "fully-vibed"
+}
