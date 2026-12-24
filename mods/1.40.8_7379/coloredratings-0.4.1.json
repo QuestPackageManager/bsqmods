@@ -1,0 +1,33 @@
+{
+  "name": "Colored Ratings",
+  "description": "Colors the rank (SSS-E) and the score percentage in-game, with per-rank and per-percentage colors you can set and save as presets.",
+  "id": "coloredratings",
+  "version": "0.4.1",
+  "author": "fecikes",
+  "authorIcon": "https://avatars.githubusercontent.com/u/329612125?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/fecikes/ColoredRatings-Quest-1.40.8/releases/download/v0.4.1/ColoredRatings.qmod",
+  "dependencies": [
+    {
+      "id": "beatsaber-hook",
+      "version": "^6.4.2"
+    },
+    {
+      "id": "paper2_scotland2",
+      "version": "^4.6.4"
+    },
+    {
+      "id": "bsml",
+      "version": "^0.4.55"
+    },
+    {
+      "id": "custom-types",
+      "version": "^0.18.3"
+    }
+  ],
+  "source": "https://github.com/fecikes/ColoredRatings-Quest-1.40.8/",
+  "cover": "https://raw.githubusercontent.com/fecikes/ColoredRatings-Quest-1.40.8/main/readme-cover.png",
+  "funding": [],
+  "website": "https://github.com/fecikes/ColoredRatings-Quest-1.40.8/",
+  "ai": "fully-vibed"
+}
