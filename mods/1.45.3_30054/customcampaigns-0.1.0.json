@@ -1,0 +1,16 @@
+{
+  "name": "CustomQampaigns",
+  "description": "CustomQampaigns: Custom Campaigns for standalone Quest: play community-made campaigns on the game's own campaign map, with mission objectives, modifiers, unlock gates, custom map backgrounds and node designs, automatic song downloads and campaign-locked songs. Put campaign folders or zips in ModData/com.beatgames.beatsaber/Mods/CustomCampaigns.",
+  "id": "customcampaigns",
+  "version": "0.1.0",
+  "author": "iamgage (port of monkeymanboy & PulseLane's Custom Campaigns)",
+  "authorIcon": "https://avatars.githubusercontent.com/u/72057145?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/iamgage/CustomQampaigns/releases/download/v0.1.0/CustomQampaigns_0.1.0.qmod",
+  "dependencies": [],
+  "source": "https://github.com/iamgage/CustomQampaigns/",
+  "cover": "https://raw.githubusercontent.com/iamgage/CustomQampaigns/main/cover.png",
+  "funding": [],
+  "website": null,
+  "ai": "fully-vibed"
+}
