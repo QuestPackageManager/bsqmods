@@ -1,0 +1,16 @@
+{
+  "name": "AutoChart",
+  "description": "A Beat Saber mod for Quest that charts any song right on your headset",
+  "id": "autochart",
+  "version": "0.1.0",
+  "author": "Letsmoe",
+  "authorIcon": "https://avatars.githubusercontent.com/u/62291876?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/Letsmoe/AutoChart/releases/download/v0.1.0/AutoChart.qmod",
+  "dependencies": [],
+  "source": "https://github.com/Letsmoe/AutoChart/",
+  "cover": "https://github.com/Letsmoe/AutoChart/releases/download/v0.1.0/AutoChart-cover.jpg",
+  "funding": [],
+  "website": "https://github.com/Letsmoe/AutoChart/",
+  "ai": "assisted"
+}
