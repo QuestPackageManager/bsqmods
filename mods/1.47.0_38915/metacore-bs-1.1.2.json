@@ -1,0 +1,45 @@
+{
+  "name": "MetaCoreBS",
+  "description": "Beat Saber-specific utilities for mod developers",
+  "id": "metacore-bs",
+  "version": "1.1.2",
+  "author": "Metalit",
+  "authorIcon": "https://avatars.githubusercontent.com/u/48568911?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/Metalit/MetaCoreBS/releases/download/v1.1.2/MetaCoreBS.qmod",
+  "dependencies": [
+    {
+      "id": "beatsaber-hook",
+      "version": "^10.1.0"
+    },
+    {
+      "id": "custom-types",
+      "version": "^1.1.1"
+    },
+    {
+      "id": "metacore",
+      "version": "^2.0.8"
+    },
+    {
+      "id": "paper2_scotland2",
+      "version": "^4.9.0"
+    },
+    {
+      "id": "reflectcpp",
+      "version": "^0.27.1"
+    },
+    {
+      "id": "song-details",
+      "version": "^2.0.1"
+    },
+    {
+      "id": "web-utils",
+      "version": "^1.0.0"
+    }
+  ],
+  "source": "https://github.com/Metalit/MetaCoreBS/",
+  "cover": null,
+  "funding": [],
+  "website": "https://github.com/Metalit/MetaCoreBS/",
+  "ai": "none"
+}
