@@ -1,0 +1,33 @@
+{
+  "name": "Quick Restart",
+  "description": "Restart a song with the press of a button",
+  "id": "quickrestart",
+  "version": "1.0.4",
+  "author": "ethanp4",
+  "authorIcon": "https://avatars.githubusercontent.com/u/157554972?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/ethanp4/quick-restart/releases/download/v1.0.4/QuickRestart_1.40.8.qmod",
+  "dependencies": [
+    {
+      "id": "beatsaber-hook",
+      "version": "^6.4.2"
+    },
+    {
+      "id": "bsml",
+      "version": "^0.4.9"
+    },
+    {
+      "id": "custom-types",
+      "version": "^0.18.4"
+    },
+    {
+      "id": "paper2_scotland2",
+      "version": "^4.8.0"
+    }
+  ],
+  "source": "https://github.com/ethanp4/quick-restart/",
+  "cover": null,
+  "funding": [],
+  "website": "https://github.com/ethanp4/quick-restart/",
+  "ai": "assisted"
+}
