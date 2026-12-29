@@ -1,0 +1,41 @@
+{
+  "name": "Studio Sync",
+  "description": "Links your headset to Playlist Studio. Send and edit playlists from your browser; they show up in game on their own, with missing songs downloaded.",
+  "id": "studiosync",
+  "version": "0.9.4",
+  "author": "MSploit",
+  "authorIcon": "https://avatars.githubusercontent.com/u/72537465?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/Spanky3651/Studio-Sync/releases/download/0.9.4/StudioSync-1.40.8.qmod",
+  "dependencies": [
+    {
+      "id": "beatsaber-hook",
+      "version": "^6.4.2"
+    },
+    {
+      "id": "bsml",
+      "version": "^0.4.55"
+    },
+    {
+      "id": "custom-types",
+      "version": "^0.18.3"
+    },
+    {
+      "id": "paper2_scotland2",
+      "version": "^4.8.0"
+    },
+    {
+      "id": "playlistcore",
+      "version": "~1.5.5"
+    },
+    {
+      "id": "songcore",
+      "version": "~1.1.26"
+    }
+  ],
+  "source": "https://github.com/Spanky3651/Studio-Sync/",
+  "cover": null,
+  "funding": [],
+  "website": "https://github.com/Spanky3651/Studio-Sync/",
+  "ai": "assisted"
+}
