@@ -25,5 +25,9 @@
     }
   ],
   "source": "https://github.com/sonicthekid/Saber-Calibrator",
-  "ai": "assisted"
+  "ai": "assisted",
+  "authorIcon": "https://avatars.githubusercontent.com/u/336642639?v=4",
+  "cover": null,
+  "funding": [],
+  "website": "https://github.com/sonicthekid/Saber-Calibrator"
 }
