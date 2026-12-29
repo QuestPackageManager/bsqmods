@@ -1,0 +1,33 @@
+{
+  "name": "Saber Calibrator",
+  "description": "Compare controller offsets against recorded swings and test suggestions per hand. Disable standalone EasyOffsetQuest.",
+  "id": "SaberCalibrator",
+  "version": "1.0.0",
+  "author": "SonicTheKid and contributors",
+  "modloader": "Scotland2",
+  "download": "https://raw.githubusercontent.com/sonicthekid/Saber-Calibrator/c0646d8080c3e077782e541690c60df6007e3fb6/downloads/SaberCalibrator-1.0.0.qmod",
+  "dependencies": [
+    {
+      "id": "beatsaber-hook",
+      "version": "^6.4.2"
+    },
+    {
+      "id": "custom-types",
+      "version": "^0.18.3"
+    },
+    {
+      "id": "bsml",
+      "version": "^0.4.55"
+    },
+    {
+      "id": "paper2_scotland2",
+      "version": "^4.6.4"
+    }
+  ],
+  "source": "https://github.com/sonicthekid/Saber-Calibrator/tree/c0646d8080c3e077782e541690c60df6007e3fb6",
+  "ai": "assisted",
+  "authorIcon": "https://avatars.githubusercontent.com/u/336642639?v=4",
+  "cover": null,
+  "funding": [],
+  "website": "https://github.com/sonicthekid/Saber-Calibrator"
+}
