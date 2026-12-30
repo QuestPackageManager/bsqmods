@@ -1,0 +1,16 @@
+{
+  "name": "SeeThrough",
+  "description": "Passthrough environments for Beat Saber gameplay and menus. Based on Transparency by LazyCoder744.",
+  "id": "transparency",
+  "version": "1.0.1",
+  "author": "LazyCoder744, AmeliaGL0w0",
+  "authorIcon": "https://avatars.githubusercontent.com/u/101548356?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/AmeliaGL0w0/seethrough/releases/download/1.0.1/SeeThrough-1.47.qmod",
+  "dependencies": [],
+  "source": "https://github.com/AmeliaGL0w0/seethrough/",
+  "cover": "https://raw.githubusercontent.com/AmeliaGL0w0/seethrough/main/st.png",
+  "funding": [],
+  "website": "https://github.com/Lazycoder744/Transparency/",
+  "ai": "fully-vibed"
+}
