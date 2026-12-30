@@ -1,0 +1,16 @@
+{
+  "name": "MindCum",
+  "description": "so.. ma  bois we are going to make your game look fucking rediculus if i spelt that correctly",
+  "id": "mindcum",
+  "version": "0.1.0",
+  "author": "Crecker",
+  "authorIcon": "https://avatars.githubusercontent.com/u/254164055?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/creckker/MindCum/releases/download/0.1.1/MindCum.qmod",
+  "dependencies": [scotland2],
+  "source": "https://github.com/creckker/MindCum/",
+  "cover": "https://raw.githubusercontent.com/creckker/MindCum/main/cover.png",
+  "funding": [],
+  "website": "https://github.com/creckker/MindCum/",
+  "ai": "assisted"
+}
