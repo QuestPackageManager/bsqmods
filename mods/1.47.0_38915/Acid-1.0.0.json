@@ -1,0 +1,16 @@
+{
+  "name": "Acid",
+  "description": "This mod creates the psudeo-effect that your playing the game on an acid trip becuase thats corny.",
+  "id": "Acid",
+  "version": "1.0.0",
+  "author": "Crecker",
+  "authorIcon": "https://avatars.githubusercontent.com/u/254164055?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/creckker/Acid/releases/download/V1.0.0/Acid.qmod",
+  "dependencies": [],
+  "source": "https://github.com/creckker/Acid/",
+  "cover": "https://raw.githubusercontent.com/creckker/Acid/main/cover.png",
+  "funding": [],
+  "website": "https://github.com/creckker/Acid/",
+  "ai": "assisted"
+}
