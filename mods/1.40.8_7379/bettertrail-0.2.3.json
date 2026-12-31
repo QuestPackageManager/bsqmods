@@ -1,0 +1,33 @@
+{
+  "name": "BetterTrail",
+  "description": "Ribbon-shaped saber trails and a thin, bright trail at the tip, with a live preview in the menu.",
+  "id": "bettertrail",
+  "version": "0.2.3",
+  "author": "fecikes",
+  "authorIcon": "https://avatars.githubusercontent.com/u/329612125?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/fecikes/BetterTrail-Quest-1.40.8/releases/download/v0.2.3/BetterTrail.qmod",
+  "dependencies": [
+    {
+      "id": "beatsaber-hook",
+      "version": "^6.4.2"
+    },
+    {
+      "id": "paper2_scotland2",
+      "version": "^4.6.4"
+    },
+    {
+      "id": "bsml",
+      "version": "^0.4.55"
+    },
+    {
+      "id": "custom-types",
+      "version": "^0.18.3"
+    }
+  ],
+  "source": "https://github.com/fecikes/BetterTrail-Quest-1.40.8/",
+  "cover": "https://raw.githubusercontent.com/fecikes/BetterTrail-Quest-1.40.8/main/readme-cover.png",
+  "funding": [],
+  "website": "https://github.com/fecikes/BetterTrail-Quest-1.40.8/",
+  "ai": "fully-vibed"
+}
