@@ -1,0 +1,16 @@
+{
+  "name": "Campaign Extended",
+  "description": "Makes the original campaign longer: new missions follow the last original one on the same map, with the same rules, unlocking and saving.",
+  "id": "campaignextended",
+  "version": "1.4.0",
+  "author": "CampaignExtended contributors",
+  "authorIcon": "https://avatars.githubusercontent.com/u/159190935?v=4",
+  "modloader": "Scotland2",
+  "download": "https://github.com/krzkawa/BeatSaber_Extended_Campain/releases/download/1.4/CampaignExtended.qmod",
+  "dependencies": [],
+  "source": "https://github.com/krzkawa/BeatSaber_Extended_Campain/",
+  "cover": null,
+  "funding": [],
+  "website": null,
+  "ai": "assisted"
+}
